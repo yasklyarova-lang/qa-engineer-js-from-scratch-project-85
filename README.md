@@ -2,14 +2,23 @@
 
 [![hexlet-check](https://github.com/yasklyarova-lang/qa-engineer-js-from-scratch-project-85/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/yasklyarova-lang/qa-engineer-js-from-scratch-project-85/actions)
 
-Протестируйте проект, который уже работает в продакшене
-
 Учебный проект Хекслета: https://ru.hexlet.io/programs/qa-engineer-js-from-scratch
 Как это должно работать: https://codebattle.hexlet.io/
 
 ## Стек
 
-- Разное
+## Стек
+
+- Ручное функциональное тестирование
+- Исследовательское тестирование
+- Google Chrome 152.0.7977.76
+- macOS 26.5.2
+- Chrome DevTools (Network, Console, Application)
+- YAML — описание тестовых артефактов
+- Markdown — оформление тестовой документации
+- Git — контроль версий
+- GitHub Issues — регистрация дефектов
+- GitHub Actions (CI) — автоматические проверки
 
 ## Установка
 

@@ -27,7 +27,7 @@ git clone https://github.com/yasklyarova-lang/qa-engineer-js-from-scratch-projec
 cd qa-engineer-js-from-scratch-project-85
 ```
 
-## Использование
+## Использование 
 
 <!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
 

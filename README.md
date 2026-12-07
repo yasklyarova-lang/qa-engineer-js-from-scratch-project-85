@@ -2,8 +2,15 @@
 
 [![hexlet-check](https://github.com/yasklyarova-lang/qa-engineer-js-from-scratch-project-85/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/yasklyarova-lang/qa-engineer-js-from-scratch-project-85/actions)
 
-Учебный проект Хекслета: https://ru.hexlet.io/programs/qa-engineer-js-from-scratch
-Как это должно работать: https://codebattle.hexlet.io/
+Учебный проект Хекслета по тестированию веб-приложения в продакшене.
+
+В рамках проекта проводится ручное функциональное и исследовательское тестирование Codebattle — онлайн-платформы для соревнований между программистами в режиме реального времени.
+
+Основная цель проекта — проверка пользовательских сценариев, выявление и документирование дефектов приложения.
+
+Тестируемое приложение: https://codebattle.hexlet.io/
+
+Учебная программа: https://ru.hexlet.io/programs/qa-engineer-js-from-scratch
 
 ## Стек
 

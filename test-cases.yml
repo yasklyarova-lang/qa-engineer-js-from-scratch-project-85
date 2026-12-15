@@ -8,15 +8,15 @@
     Пользователь не авторизован
     Имя пользователя и email не зарегистрированы в системе
   test-data: |
-    Username = testuser123
-    Email = testuser123@example.com
+    Username = yana3105
+    Email = yasklyarova@yandex.ru
     Password = Test123456
   steps:
     - Вводим имя пользователя
     - Вводим email
     - Вводим пароль
     - Подтверждаем пароль
-    - Нажимаем кнопку «Sign up»
+    - Нажимаем кнопку «Зарегистрироваться»
   expected-result: |
     Пользователь успешно зарегистрирован в системе
 
@@ -30,15 +30,15 @@
     В системе существует аккаунт с указанным email
     Указанное имя пользователя не зарегистрировано
   test-data: |
-    Username = newuser123
-    Email = testuser123@example.com
-    Password = Test123456
+    Username = yanaskl
+    Email = yasklyarova@yandex.ru
+    Password = 123456aa
   steps:
     - Вводим новое имя пользователя
     - Вводим существующий email
     - Вводим пароль
     - Подтверждаем пароль
-    - Нажимаем кнопку «Sign up»
+    - Нажимаем кнопку «Зарегистрироваться»
   expected-result: |
     Регистрация не выполнена
     Отображается сообщение о том, что email уже используется
@@ -52,15 +52,15 @@
     Пользователь не авторизован
     Указанное имя пользователя не зарегистрировано
   test-data: |
-    Username = testuser456
-    Email = invalidemail
-    Password = Test123456
+    Username = yanaskl
+    Email = yanaskl
+    Password = 1234567aa
   steps:
     - Вводим имя пользователя
     - Вводим email некорректного формата
     - Вводим пароль
     - Подтверждаем пароль
-    - Нажимаем кнопку «Sign up»
+    - Нажимаем кнопку «Зарегистрироваться»
   expected-result: |
     Регистрация не выполнена
     Отображается сообщение о некорректном формате email
@@ -74,7 +74,7 @@
     Пользователь зарегистрирован в системе
     Пользователь не авторизован
   test-data: |
-    Email = testuser123@example.com
+    Email = yasklyarova@yandex.ru
     Password = Test123456
   steps:
     - Вводим email
